@@ -49,7 +49,7 @@ const TOURNAMENTS: Tournament[] = [
     description:
       "Circuito oficial de EA. Open Ladder clasificatoria → Regional Qualifiers → Global Qualifier presencial en Londres (64 jugadores) → FC Pro Open (24 jugadores). Camino al FC Pro World Championship 2027.",
     status: "live",
-    statusLabel: "Global Qualifier finalizado en BBC Studios, Londres (5-7 nov) · FC Pro Open (24 jugadores) arranca el 30 de noviembre",
+    statusLabel: "Global Qualifier finalizado en BBC Studios, Londres (5-7 nov) · FC Pro Open (24 jugadores) en curso (fase de grupos desde el 30 de noviembre)",
     dates: "21 Sep — 3 Oct 2026 (Open Ladder, finalizado) + Regional Qualifiers 10-11 oct (finalizado) + Global Qualifier en BBC Studios, Londres, 5-7 nov (finalizado) + FC Pro Open: fase de grupos 30 nov 2026 — 18 ene 2027, final 25 ene 2027",
     prizePool: "US$2.5M (temporada completa) · FC Pro Open: US$533K",
     mode: "Ultimate Team 1v1",
@@ -124,8 +124,9 @@ const TOURNAMENTS: Tournament[] = [
     description:
       "Mayor evento multi-juego del mundo. FC Pro World Championship se juega acá. 2026 fue en París; 2027 será en Riad, Arabia Saudita.",
     status: "upcoming",
-    statusLabel: "2026 finalizado (París) · EA SPORTS FC 27 confirmado como título para 2027 en Riad, fecha y formato de FC aún sin anunciar",
+    statusLabel: "2026 finalizado (París) · FC Pro 27 World Championship confirmado para 2027 en Riad: US$1M, 36 jugadores — sede exacta y fecha del torneo de FC aún sin anunciar",
     dates: "2026: Jul—Ago (finalizado) · 2027: ventana general del evento 16 jul — 1 ago en Riad (fechas específicas del torneo de FC 27 por confirmar)",
+    prizePool: "US$1M (FC Pro 27 World Championship, 36 jugadores)",
     mode: "Ultimate Team 1v1",
     region: "Global",
     category: "international",
