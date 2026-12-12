@@ -172,6 +172,26 @@ const TOURNAMENTS: Tournament[] = [
     ],
     updatedAt: now,
   },
+  {
+    slug: "epremier-league",
+    name: "ePremier League",
+    shortName: "ePL",
+    org: "Premier League × EA Sports",
+    description:
+      "Competencia oficial entre los 20 clubes de la Premier League inglesa. Cada club presenta hasta 2 jugadores (40 en total) en formato 1v1 bajo sus colores. Clasificatorias online → playoffs de club → fase de grupos y eliminatorias presenciales en Londres. El campeón obtiene plazas a la eChampions League y al FC Pro World Championship.",
+    status: "upcoming",
+    statusLabel: "Inscripciones abiertas con pozo aumentado a £150K · clasificatorias online en curso (nov-dic) · fase de grupos presencial 6-7 mar, Gran Final 4 abr 2027 en Londres",
+    dates: "Nov—Dic 2026 (inscripciones y clasificatorias online) · Ene 2027 (playoffs de club) · 6-7 Mar 2027 (fase de grupos presencial) · 3-4 Abr 2027 (eliminatorias y Gran Final), Londres",
+    prizePool: "£150,000",
+    mode: "Ultimate Team 1v1 (por club, 2 jugadores)",
+    region: "Inglaterra (Premier League)",
+    category: "international",
+    links: [
+      { label: "Web oficial", url: "https://www.ea.com/games/ea-sports-fc/fc-pro/epremier-league" },
+      { label: "Premier League", url: "https://www.premierleague.com/partners/ea-sports" },
+    ],
+    updatedAt: now,
+  },
   // ─── ARGENTINA ─────────────────────────────────────────
   {
     slug: "odesur-2026",
