@@ -3,11 +3,11 @@
     "id": 5536,
     "name": "Ligue 1 POTM November",
     "description": "Earn the Ligue 1 jugador of the Month for November.",
-    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/es/27-50572401.0162297510e50751e58eacb75e43b8957d8da90c8b21fcb266c7a2f4a311b1d3.webp",
+    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50572401.c3e09d025fff11feafa7f9b026bf96338d1844b04d927cde71122dd2c55c278f.webp",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/301.png",
-    "cost": 15035,
-    "costPc": 16275,
-    "endTime": "2027-01-14T18:00:01.610639Z",
+    "cost": 14440,
+    "costPc": 15740,
+    "endTime": "2027-01-14T18:00:01.435305Z",
     "isNew": true,
     "isRepeatable": false,
     "isExpired": false,
@@ -31,24 +31,24 @@
           "Rating: mín. 45"
         ],
         "awards": [],
-        "cheapestCoins": 15035,
-        "cheapestPc": 16275,
+        "cheapestCoins": 14440,
+        "cheapestPc": 15740,
         "solutionUrl": null,
         "solutionUuid": null
       }
     ],
-    "cheapestTotal": 15035,
-    "cheapestTotalPc": 16275
+    "cheapestTotal": 14440,
+    "cheapestTotalPc": 15740
   },
   {
     "id": 5535,
     "name": "Nicolò Rovella",
     "description": "Earn a Festive Showdown Nicolò Rovella from the EA SPORTS FC Supercup match-up between Lombardia FC and SS Lazio.",
-    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/es/27-50586649.7aa0b1734632407e5e2c805f564cc11a269b0a730f6a6d8f5e2df7b61eb78258.webp",
+    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50586649.2fa28eb7dc7ea266a3ddc99b5dad2fc1deca18ebf93e507bb70214fa8faa32d4.webp",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/290.png",
-    "cost": 26715,
-    "costPc": 29380,
-    "endTime": "2026-12-22T18:00:01.603059Z",
+    "cost": 25430,
+    "costPc": 27950,
+    "endTime": "2026-12-22T18:00:01.427994Z",
     "isNew": true,
     "isRepeatable": false,
     "isExpired": false,
@@ -72,24 +72,24 @@
           "Rating: mín. 45"
         ],
         "awards": [],
-        "cheapestCoins": 26715,
-        "cheapestPc": 29380,
+        "cheapestCoins": 25430,
+        "cheapestPc": 27950,
         "solutionUrl": null,
         "solutionUuid": null
       }
     ],
-    "cheapestTotal": 26715,
-    "cheapestTotalPc": 29380
+    "cheapestTotal": 25430,
+    "cheapestTotalPc": 27950
   },
   {
     "id": 5534,
     "name": "Andy Diouf",
     "description": "Earn a Festive Showdown Andy Diouf from the EA SPORTS FC Supercup match-up between Lombardia FC and SS Lazio.",
-    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/es/27-50600182.51bd41e7371705652916c1cab9685b6a4f932c54077c1c6a88e1545440eff3ca.webp",
+    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50600182.7d6f22589375ed18c38309b0cb54c973eba54542688d5a858fac0d7701f8e878.webp",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/289.png",
-    "cost": 26715,
-    "costPc": 25610,
-    "endTime": "2026-12-22T18:00:01.596288Z",
+    "cost": 25430,
+    "costPc": 27950,
+    "endTime": "2026-12-22T18:00:01.420824Z",
     "isNew": true,
     "isRepeatable": false,
     "isExpired": false,
@@ -113,14 +113,14 @@
           "Rating: mín. 45"
         ],
         "awards": [],
-        "cheapestCoins": 26715,
-        "cheapestPc": 25610,
+        "cheapestCoins": 25430,
+        "cheapestPc": 27950,
         "solutionUrl": null,
         "solutionUuid": null
       }
     ],
-    "cheapestTotal": 26715,
-    "cheapestTotalPc": 25610
+    "cheapestTotal": 25430,
+    "cheapestTotalPc": 27950
   },
   {
     "id": 5533,
@@ -128,9 +128,9 @@
     "description": "Ganá un sobre con 10 jugadores oro, de 82 o más.",
     "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/310.png",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/310.png",
-    "cost": 21200,
-    "costPc": 22000,
-    "endTime": "2027-01-12T18:00:00.562567Z",
+    "cost": 20900,
+    "costPc": 21900,
+    "endTime": "2027-01-12T18:00:00.692435Z",
     "isNew": true,
     "isRepeatable": true,
     "isExpired": false,
@@ -149,14 +149,14 @@
           "Media del equipo: mín. 81"
         ],
         "awards": [],
-        "cheapestCoins": 21200,
-        "cheapestPc": 22000,
-        "solutionUrl": "https://www.fut.gg/27/squad-builder/391a05e7-76b0-4d99-9272-cfca8c898eae/",
-        "solutionUuid": "391a05e7-76b0-4d99-9272-cfca8c898eae"
+        "cheapestCoins": 20900,
+        "cheapestPc": 21900,
+        "solutionUrl": "https://www.fut.gg/27/squad-builder/96199e38-f2a9-47d6-ae91-32f9915c5993/",
+        "solutionUuid": "96199e38-f2a9-47d6-ae91-32f9915c5993"
       }
     ],
-    "cheapestTotal": 21200,
-    "cheapestTotalPc": 22000
+    "cheapestTotal": 20900,
+    "cheapestTotalPc": 21900
   },
   {
     "id": 5532,
@@ -165,8 +165,8 @@
     "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/295.png",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/295.png",
     "cost": 200,
-    "costPc": 200,
-    "endTime": "2027-01-14T18:00:17.232661Z",
+    "costPc": 250,
+    "endTime": "2027-01-14T18:00:00.343390Z",
     "isNew": true,
     "isRepeatable": true,
     "isExpired": false,
@@ -186,13 +186,13 @@
         ],
         "awards": [],
         "cheapestCoins": 200,
-        "cheapestPc": 200,
+        "cheapestPc": 250,
         "solutionUrl": "https://www.fut.gg/27/squad-builder/d8dead80-2347-4060-bcd3-5bf4875c7958/",
         "solutionUuid": "d8dead80-2347-4060-bcd3-5bf4875c7958"
       }
     ],
     "cheapestTotal": 200,
-    "cheapestTotalPc": 200
+    "cheapestTotalPc": 250
   },
   {
     "id": 5531,
@@ -200,9 +200,9 @@
     "description": "Ganá un sobre con 10 jugadores oro, rated between 75 and 82. Does not include TOTW or campaign items.",
     "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/294.png",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/294.png",
-    "cost": 2250,
-    "costPc": 2750,
-    "endTime": "2027-01-14T18:00:00.546456Z",
+    "cost": 2000,
+    "costPc": 2250,
+    "endTime": "2027-01-14T18:00:00.664330Z",
     "isNew": true,
     "isRepeatable": true,
     "isExpired": false,
@@ -222,14 +222,14 @@
           "Jugadores: 10"
         ],
         "awards": [],
-        "cheapestCoins": 2250,
-        "cheapestPc": 2750,
-        "solutionUrl": "https://www.fut.gg/27/squad-builder/bfc444a0-3e2b-4f4d-9170-aed61d4e635b/",
-        "solutionUuid": "bfc444a0-3e2b-4f4d-9170-aed61d4e635b"
+        "cheapestCoins": 2000,
+        "cheapestPc": 2250,
+        "solutionUrl": "https://www.fut.gg/27/squad-builder/986ddda4-05b1-4723-99d2-2ecf9a7f9f23/",
+        "solutionUuid": "986ddda4-05b1-4723-99d2-2ecf9a7f9f23"
       }
     ],
-    "cheapestTotal": 2250,
-    "cheapestTotalPc": 2750
+    "cheapestTotal": 2000,
+    "cheapestTotalPc": 2250
   },
   {
     "id": 5530,
@@ -237,9 +237,9 @@
     "description": "Ganá un sobre con 12 plata jugadores.",
     "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/293.png",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/293.png",
-    "cost": 500,
+    "cost": 350,
     "costPc": 350,
-    "endTime": "2027-01-14T18:00:00.488803Z",
+    "endTime": "2027-01-14T18:00:01.688048Z",
     "isNew": true,
     "isRepeatable": true,
     "isExpired": false,
@@ -258,13 +258,13 @@
           "Jugadores: 1"
         ],
         "awards": [],
-        "cheapestCoins": 500,
+        "cheapestCoins": 350,
         "cheapestPc": 350,
         "solutionUrl": "https://www.fut.gg/27/squad-builder/2f933be5-c5ce-4e7f-a008-499fdb48873d/",
         "solutionUuid": "2f933be5-c5ce-4e7f-a008-499fdb48873d"
       }
     ],
-    "cheapestTotal": 500,
+    "cheapestTotal": 350,
     "cheapestTotalPc": 350
   },
   {
@@ -273,9 +273,9 @@
     "description": "Complete challenges themed around this week's key matchups.",
     "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/254.png",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/254.png",
-    "cost": 17200,
-    "costPc": 16700,
-    "endTime": "2026-12-24T18:00:00.314751Z",
+    "cost": 15400,
+    "costPc": 23500,
+    "endTime": "2026-12-24T18:00:00.480029Z",
     "isNew": true,
     "isRepeatable": false,
     "isExpired": false,
@@ -299,10 +299,10 @@
         "awards": [
           "Large plata sobre de jugadores"
         ],
-        "cheapestCoins": 3550,
-        "cheapestPc": 3100,
-        "solutionUrl": "https://www.fut.gg/27/squad-builder/280cdb9c-fd05-4746-a399-84d6a11bff35/",
-        "solutionUuid": "280cdb9c-fd05-4746-a399-84d6a11bff35"
+        "cheapestCoins": 3250,
+        "cheapestPc": 4350,
+        "solutionUrl": "https://www.fut.gg/27/squad-builder/635c41ef-cb72-4bae-9672-824b7e05ed7a/",
+        "solutionUuid": "635c41ef-cb72-4bae-9672-824b7e05ed7a"
       },
       {
         "name": "FC Barcelona - Real Sociedad",
@@ -318,10 +318,10 @@
         "awards": [
           "pequeño oro sobre de jugadores"
         ],
-        "cheapestCoins": 3700,
-        "cheapestPc": 3200,
-        "solutionUrl": "https://www.fut.gg/27/squad-builder/9270f180-2aee-4904-9f79-d7670ae26e43/",
-        "solutionUuid": "9270f180-2aee-4904-9f79-d7670ae26e43"
+        "cheapestCoins": 2950,
+        "cheapestPc": 4100,
+        "solutionUrl": "https://www.fut.gg/27/squad-builder/4bd62736-6108-4a48-ab6e-651a6bea6378/",
+        "solutionUuid": "4bd62736-6108-4a48-ab6e-651a6bea6378"
       },
       {
         "name": "Milano FC v Como 1907",
@@ -337,10 +337,10 @@
         "awards": [
           "pequeño Electrum sobre"
         ],
-        "cheapestCoins": 5400,
-        "cheapestPc": 4750,
-        "solutionUrl": "https://www.fut.gg/27/squad-builder/3e27e813-1e55-4232-93cf-3c20896cd50f/",
-        "solutionUuid": "3e27e813-1e55-4232-93cf-3c20896cd50f"
+        "cheapestCoins": 5100,
+        "cheapestPc": 8900,
+        "solutionUrl": "https://www.fut.gg/27/squad-builder/e3f55238-566f-429f-a522-410dd9f1b4d5/",
+        "solutionUuid": "e3f55238-566f-429f-a522-410dd9f1b4d5"
       },
       {
         "name": "Arsenal - Manchester United",
@@ -356,14 +356,14 @@
         "awards": [
           "Large Mixed Electrum sobre de jugadores"
         ],
-        "cheapestCoins": 4550,
-        "cheapestPc": 5650,
-        "solutionUrl": "https://www.fut.gg/27/squad-builder/f28e86a3-9b41-42d5-84aa-a5e5caf0243e/",
-        "solutionUuid": "f28e86a3-9b41-42d5-84aa-a5e5caf0243e"
+        "cheapestCoins": 4100,
+        "cheapestPc": 6150,
+        "solutionUrl": "https://www.fut.gg/27/squad-builder/cf421768-ded2-4220-a4ce-b8e85385d89f/",
+        "solutionUuid": "cf421768-ded2-4220-a4ce-b8e85385d89f"
       }
     ],
-    "cheapestTotal": 17200,
-    "cheapestTotalPc": 16700
+    "cheapestTotal": 15400,
+    "cheapestTotalPc": 23500
   },
   {
     "id": 5528,
@@ -371,9 +371,9 @@
     "description": "Earn 1 of 4 jugadores released via select SBCs between November 6th and December 3rd (not including Base Icon, Base Hero or equipo Foundations SBCs).",
     "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/276.png",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/276.png",
-    "cost": 58070,
-    "costPc": 56790,
-    "endTime": "2027-01-13T18:00:01.395460Z",
+    "cost": 56430,
+    "costPc": 61930,
+    "endTime": "2027-01-13T18:00:01.114101Z",
     "isNew": false,
     "isRepeatable": true,
     "isExpired": false,
@@ -391,14 +391,14 @@
           "Rating: mín. 45"
         ],
         "awards": [],
-        "cheapestCoins": 58070,
-        "cheapestPc": 56790,
+        "cheapestCoins": 56430,
+        "cheapestPc": 61930,
         "solutionUrl": null,
         "solutionUuid": null
       }
     ],
-    "cheapestTotal": 58070,
-    "cheapestTotalPc": 56790
+    "cheapestTotal": 56430,
+    "cheapestTotalPc": 61930
   },
   {
     "id": 5527,
@@ -406,9 +406,9 @@
     "description": "Complete this challenge to earn a reward.",
     "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/296.png",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/296.png",
-    "cost": 4350,
-    "costPc": 4300,
-    "endTime": "2026-12-19T18:00:00.335352Z",
+    "cost": 4050,
+    "costPc": 3850,
+    "endTime": "2026-12-19T18:00:00.489854Z",
     "isNew": false,
     "isRepeatable": false,
     "isExpired": false,
@@ -431,14 +431,14 @@
           "Chemistry: mín. 24"
         ],
         "awards": [],
-        "cheapestCoins": 4350,
-        "cheapestPc": 4300,
-        "solutionUrl": "https://www.fut.gg/27/squad-builder/ef6b0394-baca-4193-bcda-5b422a6cdb6e/",
-        "solutionUuid": "ef6b0394-baca-4193-bcda-5b422a6cdb6e"
+        "cheapestCoins": 4050,
+        "cheapestPc": 3850,
+        "solutionUrl": "https://www.fut.gg/27/squad-builder/54c27ed6-aac6-4c5d-bb41-0177319a6dbb/",
+        "solutionUuid": "54c27ed6-aac6-4c5d-bb41-0177319a6dbb"
       }
     ],
-    "cheapestTotal": 4350,
-    "cheapestTotalPc": 4300
+    "cheapestTotal": 4050,
+    "cheapestTotalPc": 3850
   },
   {
     "id": 5526,
@@ -446,9 +446,9 @@
     "description": "Earn 1 of 3 Base Icon jugador Item, between Karl-Heinz Rummenigge, Francesco Totti and Cafu. (see Reward Details)",
     "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/270.png",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/270.png",
-    "cost": 385880,
-    "costPc": 377800,
-    "endTime": "2027-01-06T18:00:01.210075Z",
+    "cost": 374520,
+    "costPc": 412440,
+    "endTime": "2027-01-06T18:00:00.920781Z",
     "isNew": false,
     "isRepeatable": false,
     "isExpired": false,
@@ -468,8 +468,8 @@
         "awards": [
           "Large oro sobre"
         ],
-        "cheapestCoins": 96470,
-        "cheapestPc": 94450,
+        "cheapestCoins": 93630,
+        "cheapestPc": 103110,
         "solutionUrl": null,
         "solutionUuid": null
       },
@@ -482,8 +482,8 @@
         "awards": [
           "Large oro sobre"
         ],
-        "cheapestCoins": 96470,
-        "cheapestPc": 94450,
+        "cheapestCoins": 93630,
+        "cheapestPc": 103110,
         "solutionUrl": null,
         "solutionUuid": null
       },
@@ -496,8 +496,8 @@
         "awards": [
           "Large oro sobre"
         ],
-        "cheapestCoins": 96470,
-        "cheapestPc": 94450,
+        "cheapestCoins": 93630,
+        "cheapestPc": 103110,
         "solutionUrl": null,
         "solutionUuid": null
       },
@@ -510,24 +510,24 @@
         "awards": [
           "Large oro sobre"
         ],
-        "cheapestCoins": 96470,
-        "cheapestPc": 94450,
+        "cheapestCoins": 93630,
+        "cheapestPc": 103110,
         "solutionUrl": null,
         "solutionUuid": null
       }
     ],
-    "cheapestTotal": 385880,
-    "cheapestTotalPc": 377800
+    "cheapestTotal": 374520,
+    "cheapestTotalPc": 412440
   },
   {
     "id": 5525,
     "name": "Natan de Souza",
     "description": "Earn a Festive Showdown Natan de Souza from the LALIGA match-up between Athletic Club and Real Betis.",
-    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/es/27-50609185.52503a9e144329e7ddef6c9ea9c908674b2d2be0080c7d88f351fdd819575c28.webp",
+    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50609185.8a11d08f34222be0b53aff717852a996b9c10cf848e06816a08987e2e45e22dd.webp",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/280.png",
-    "cost": 67670,
-    "costPc": 65940,
-    "endTime": "2026-12-21T18:00:01.568525Z",
+    "cost": 65730,
+    "costPc": 71980,
+    "endTime": "2026-12-21T18:00:01.396708Z",
     "isNew": false,
     "isRepeatable": false,
     "isExpired": false,
@@ -551,24 +551,24 @@
           "Rating: mín. 45"
         ],
         "awards": [],
-        "cheapestCoins": 67670,
-        "cheapestPc": 65940,
+        "cheapestCoins": 65730,
+        "cheapestPc": 71980,
         "solutionUrl": null,
         "solutionUuid": null
       }
     ],
-    "cheapestTotal": 67670,
-    "cheapestTotalPc": 65940
+    "cheapestTotal": 65730,
+    "cheapestTotalPc": 71980
   },
   {
     "id": 5524,
     "name": "Vivian Moreno",
     "description": "Earn a Festive Showdown Vivian Moreno from the LALIGA match-up between Athletic Club and Real Betis.",
-    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/es/27-50580198.84d038011de8072db91762be32f50db8b337110d928c7104b17465702193596e.webp",
+    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50580198.a809c0b04389ec8f0742ff22845b82e9213eee2ccd2ab320f8a4f21b22806a41.webp",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/279.png",
-    "cost": 67670,
-    "costPc": 65940,
-    "endTime": "2026-12-21T18:00:01.561163Z",
+    "cost": 65730,
+    "costPc": 71980,
+    "endTime": "2026-12-21T18:00:01.389208Z",
     "isNew": false,
     "isRepeatable": false,
     "isExpired": false,
@@ -592,14 +592,14 @@
           "Rating: mín. 45"
         ],
         "awards": [],
-        "cheapestCoins": 67670,
-        "cheapestPc": 65940,
+        "cheapestCoins": 65730,
+        "cheapestPc": 71980,
         "solutionUrl": null,
         "solutionUuid": null
       }
     ],
-    "cheapestTotal": 67670,
-    "cheapestTotalPc": 65940
+    "cheapestTotal": 65730,
+    "cheapestTotalPc": 71980
   },
   {
     "id": 5523,
@@ -607,9 +607,9 @@
     "description": "Ganá un sobre con 1 oro jugador Item, de 85 o más.",
     "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/275.png",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/275.png",
-    "cost": 4940,
-    "costPc": 4870,
-    "endTime": "2026-12-22T18:00:01.387986Z",
+    "cost": 4850,
+    "costPc": 5330,
+    "endTime": "2026-12-22T18:00:01.104218Z",
     "isNew": false,
     "isRepeatable": true,
     "isExpired": false,
@@ -627,14 +627,14 @@
           "Rating: mín. 45"
         ],
         "awards": [],
-        "cheapestCoins": 4940,
-        "cheapestPc": 4870,
+        "cheapestCoins": 4850,
+        "cheapestPc": 5330,
         "solutionUrl": null,
         "solutionUuid": null
       }
     ],
-    "cheapestTotal": 4940,
-    "cheapestTotalPc": 4870
+    "cheapestTotal": 4850,
+    "cheapestTotalPc": 5330
   },
   {
     "id": 5520,
@@ -644,7 +644,7 @@
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/269.png",
     "cost": 3250,
     "costPc": 3250,
-    "endTime": "2026-12-21T18:00:01.099653Z",
+    "endTime": "2026-12-21T18:00:00.842331Z",
     "isNew": false,
     "isRepeatable": true,
     "isExpired": false,
@@ -678,9 +678,9 @@
     "description": "Ganá un sobre con 1 Base Icon jugador Item, rated 91 or lower.",
     "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/267.png",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/267.png",
-    "cost": 183340,
-    "costPc": 179160,
-    "endTime": "2026-12-19T18:00:01.370161Z",
+    "cost": 177960,
+    "costPc": 195560,
+    "endTime": "2026-12-19T18:00:01.076585Z",
     "isNew": false,
     "isRepeatable": true,
     "isExpired": false,
@@ -700,8 +700,8 @@
         "awards": [
           "Large oro sobre"
         ],
-        "cheapestCoins": 91670,
-        "cheapestPc": 89580,
+        "cheapestCoins": 88980,
+        "cheapestPc": 97780,
         "solutionUrl": null,
         "solutionUuid": null
       },
@@ -714,24 +714,24 @@
         "awards": [
           "Large oro sobre"
         ],
-        "cheapestCoins": 91670,
-        "cheapestPc": 89580,
+        "cheapestCoins": 88980,
+        "cheapestPc": 97780,
         "solutionUrl": null,
         "solutionUuid": null
       }
     ],
-    "cheapestTotal": 183340,
-    "cheapestTotalPc": 179160
+    "cheapestTotal": 177960,
+    "cheapestTotalPc": 195560
   },
   {
     "id": 5518,
     "name": "Andrea Cambiaso",
     "description": "Earn a Festive Showdown Andrea Cambiaso from the Serie A match-up between AS Roma and Juventus.",
-    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/es/27-50590614.ce0c2a35396654c5f61709cdc1bf9c5635c2c29fc34565130eb8a68fb2694f94.webp",
+    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50590614.604e799f45785febd1ea6e0e0d9d2a69fefed7f375d76a4667449a3dddfe5533.webp",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/260.png",
-    "cost": 53270,
-    "costPc": 51920,
-    "endTime": "2026-12-19T18:00:01.532755Z",
+    "cost": 51780,
+    "costPc": 56600,
+    "endTime": "2026-12-19T18:00:01.360651Z",
     "isNew": false,
     "isRepeatable": false,
     "isExpired": false,
@@ -755,24 +755,24 @@
           "Rating: mín. 45"
         ],
         "awards": [],
-        "cheapestCoins": 53270,
-        "cheapestPc": 51920,
+        "cheapestCoins": 51780,
+        "cheapestPc": 56600,
         "solutionUrl": null,
         "solutionUuid": null
       }
     ],
-    "cheapestTotal": 53270,
-    "cheapestTotalPc": 51920
+    "cheapestTotal": 51780,
+    "cheapestTotalPc": 56600
   },
   {
     "id": 5517,
     "name": "Wesley",
     "description": "Earn a Festive Showdown Wesley from the Serie A match-up between AS Roma and Juventus.",
-    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/es/27-50411818.fec23f81dc769161b193299236cb91a648c35c216f347df1afcab8f09eccf04e.webp",
+    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50411818.52bced9863ad84d36cb7ce6f282068084a697601784a0dd9fba376e8481e8cb5.webp",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/259.png",
-    "cost": 53270,
-    "costPc": 51920,
-    "endTime": "2026-12-19T18:00:01.525032Z",
+    "cost": 51780,
+    "costPc": 56600,
+    "endTime": "2026-12-19T18:00:01.350646Z",
     "isNew": false,
     "isRepeatable": false,
     "isExpired": false,
@@ -796,24 +796,24 @@
           "Rating: mín. 45"
         ],
         "awards": [],
-        "cheapestCoins": 53270,
-        "cheapestPc": 51920,
+        "cheapestCoins": 51780,
+        "cheapestPc": 56600,
         "solutionUrl": null,
         "solutionUuid": null
       }
     ],
-    "cheapestTotal": 53270,
-    "cheapestTotalPc": 51920
+    "cheapestTotal": 51780,
+    "cheapestTotalPc": 56600
   },
   {
     "id": 5515,
     "name": "Claudio Pizarro",
     "description": "Earn a Festive Showdown Claudio Pizarro from the Bundesliga match-up between FC Bayern München and SV Werder Bremen.",
-    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/es/27-83911500.fa9d18b9074089f5e7d2d55a83107b310b0663e82f1183779f3deb016351fa4b.webp",
+    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-83911500.2f9a031fcd11eb05770624fd92cb4cba0b2d5e07d91e11fec3707828a62271be.webp",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/282.png",
-    "cost": 96470,
-    "costPc": 94450,
-    "endTime": "2026-12-18T18:00:01.589269Z",
+    "cost": 93630,
+    "costPc": 103110,
+    "endTime": "2026-12-18T18:00:01.412842Z",
     "isNew": false,
     "isRepeatable": false,
     "isExpired": false,
@@ -837,24 +837,24 @@
           "Rating: mín. 45"
         ],
         "awards": [],
-        "cheapestCoins": 96470,
-        "cheapestPc": 94450,
+        "cheapestCoins": 93630,
+        "cheapestPc": 103110,
         "solutionUrl": null,
         "solutionUuid": null
       }
     ],
-    "cheapestTotal": 96470,
-    "cheapestTotalPc": 94450
+    "cheapestTotal": 93630,
+    "cheapestTotalPc": 103110
   },
   {
     "id": 5514,
     "name": "Roy Makaay",
     "description": "Earn a Festive Showdown Roy Makaay from the Bundesliga match-up between FC Bayern München and SV Werder Bremen.",
-    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/es/27-83896784.ac6dfc9f57064b537cad367f57aedd96a0d1febabb235b70d528fa3a693b80f1.webp",
+    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-83896784.0fa1de8b3614de14b08f2cc02123fc69c868196ee6ead480d248149592378ec5.webp",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/281.png",
-    "cost": 96470,
-    "costPc": 94450,
-    "endTime": "2026-12-18T18:00:01.577210Z",
+    "cost": 93630,
+    "costPc": 103110,
+    "endTime": "2026-12-18T18:00:01.403917Z",
     "isNew": false,
     "isRepeatable": false,
     "isExpired": false,
@@ -878,24 +878,24 @@
           "Rating: mín. 45"
         ],
         "awards": [],
-        "cheapestCoins": 96470,
-        "cheapestPc": 94450,
+        "cheapestCoins": 93630,
+        "cheapestPc": 103110,
         "solutionUrl": null,
         "solutionUuid": null
       }
     ],
-    "cheapestTotal": 96470,
-    "cheapestTotalPc": 94450
+    "cheapestTotal": 93630,
+    "cheapestTotalPc": 103110
   },
   {
     "id": 5513,
     "name": "Amad",
     "description": "Earn a Festive Showdown Amad from the Premier League match-up between Arsenal and Manchester United.",
-    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/es/27-50585736.c0e1250fc860347978a37365db9d08bfef0d2098c0eb349a539fb9fb2277b409.webp",
+    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50585736.a14446103d59d1b6136a71f08c60d06679eba27f120d6f39e6ac02de9a53eabd.webp",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/258.png",
-    "cost": 72470,
-    "costPc": 70810,
-    "endTime": "2026-12-20T16:00:01.510475Z",
+    "cost": 70380,
+    "costPc": 77310,
+    "endTime": "2026-12-20T16:00:01.343882Z",
     "isNew": false,
     "isRepeatable": false,
     "isExpired": false,
@@ -919,24 +919,24 @@
           "Rating: mín. 45"
         ],
         "awards": [],
-        "cheapestCoins": 72470,
-        "cheapestPc": 70810,
+        "cheapestCoins": 70380,
+        "cheapestPc": 77310,
         "solutionUrl": null,
         "solutionUuid": null
       }
     ],
-    "cheapestTotal": 72470,
-    "cheapestTotalPc": 70810
+    "cheapestTotal": 70380,
+    "cheapestTotalPc": 77310
   },
   {
     "id": 5512,
     "name": "Kai Havertz",
     "description": "Earn a Festive Showdown Kai Havertz from the Premier League match-up between Arsenal and Manchester United.",
-    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/es/27-50567438.6f24a2d999f4b21d236679a6f97acab768d5603c4c951541628b7e9335f1e3bb.webp",
+    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50567438.9d35570a1b3a5ef4e9560376fb6632bd1dd8b83c17a96343a032085cf6eeed3b.webp",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/257.png",
-    "cost": 72470,
-    "costPc": 70810,
-    "endTime": "2026-12-20T16:00:01.503552Z",
+    "cost": 70380,
+    "costPc": 77310,
+    "endTime": "2026-12-20T16:00:01.336711Z",
     "isNew": false,
     "isRepeatable": false,
     "isExpired": false,
@@ -960,24 +960,24 @@
           "Rating: mín. 45"
         ],
         "awards": [],
-        "cheapestCoins": 72470,
-        "cheapestPc": 70810,
+        "cheapestCoins": 70380,
+        "cheapestPc": 77310,
         "solutionUrl": null,
         "solutionUuid": null
       }
     ],
-    "cheapestTotal": 72470,
-    "cheapestTotalPc": 70810
+    "cheapestTotal": 70380,
+    "cheapestTotalPc": 77310
   },
   {
     "id": 5511,
     "name": "Roberto Alvarado",
     "description": "Earn a special equipo Foundations Roberto Alvarado.",
-    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/es/27-50568691.6d91080f54b98ddd8bbce27aa677992338672427b0d8b5e9b2b67dcce73b415a.webp",
+    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50568691.bcd5f9ac1d52e43bcb94b77510a8753878c40ea7f29f85f3d91589906b967d44.webp",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/239.png",
-    "cost": 14680,
-    "costPc": 14480,
-    "endTime": "2026-12-18T18:00:01.474716Z",
+    "cost": 14440,
+    "costPc": 15740,
+    "endTime": "2026-12-18T18:00:01.297212Z",
     "isNew": false,
     "isRepeatable": false,
     "isExpired": false,
@@ -1001,14 +1001,14 @@
           "Rating: mín. 45"
         ],
         "awards": [],
-        "cheapestCoins": 14680,
-        "cheapestPc": 14480,
+        "cheapestCoins": 14440,
+        "cheapestPc": 15740,
         "solutionUrl": null,
         "solutionUuid": null
       }
     ],
-    "cheapestTotal": 14680,
-    "cheapestTotalPc": 14480
+    "cheapestTotal": 14440,
+    "cheapestTotalPc": 15740
   },
   {
     "id": 5510,
@@ -1016,9 +1016,9 @@
     "description": "Ganá un sobre con 1 TOTW jugador Item, de 83 o más, from TOTW 1 to 13.",
     "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/277.png",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/277.png",
-    "cost": 14680,
-    "costPc": 14480,
-    "endTime": "2026-12-18T18:00:01.402519Z",
+    "cost": 14440,
+    "costPc": 15740,
+    "endTime": "2026-12-18T18:00:01.121854Z",
     "isNew": false,
     "isRepeatable": true,
     "isExpired": false,
@@ -1036,14 +1036,14 @@
           "Rating: mín. 45"
         ],
         "awards": [],
-        "cheapestCoins": 14680,
-        "cheapestPc": 14480,
+        "cheapestCoins": 14440,
+        "cheapestPc": 15740,
         "solutionUrl": null,
         "solutionUuid": null
       }
     ],
-    "cheapestTotal": 14680,
-    "cheapestTotalPc": 14480
+    "cheapestTotal": 14440,
+    "cheapestTotalPc": 15740
   },
   {
     "id": 5509,
@@ -1051,9 +1051,9 @@
     "description": "Ganá un sobre con 1 DFG, Future Stars, Ultimate Scream (not including Heroes), UEFA RTTK, Hall of FUT Unleashed or Thunderstruck (not including Icons) jugador Item.",
     "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/266.png",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/266.png",
-    "cost": 29220,
-    "costPc": 28510,
-    "endTime": "2026-12-18T18:00:01.360036Z",
+    "cost": 28530,
+    "costPc": 31130,
+    "endTime": "2026-12-18T18:00:01.068392Z",
     "isNew": false,
     "isRepeatable": true,
     "isExpired": false,
@@ -1071,14 +1071,14 @@
           "Rating: mín. 45"
         ],
         "awards": [],
-        "cheapestCoins": 29220,
-        "cheapestPc": 28510,
+        "cheapestCoins": 28530,
+        "cheapestPc": 31130,
         "solutionUrl": null,
         "solutionUuid": null
       }
     ],
-    "cheapestTotal": 29220,
-    "cheapestTotalPc": 28510
+    "cheapestTotal": 28530,
+    "cheapestTotalPc": 31130
   },
   {
     "id": 5508,
@@ -1086,9 +1086,9 @@
     "description": "Earn 1 of 3 DFG, Future Stars, Ultimate Scream (not including Heroes), UEFA RTTK, Hall of FUT Unleashed or Thunderstruck (not including Icons) jugador Item.",
     "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/265.png",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/265.png",
-    "cost": 58070,
-    "costPc": 56790,
-    "endTime": "2026-12-18T18:00:01.352312Z",
+    "cost": 56430,
+    "costPc": 61930,
+    "endTime": "2026-12-18T18:00:01.060823Z",
     "isNew": false,
     "isRepeatable": true,
     "isExpired": false,
@@ -1106,24 +1106,24 @@
           "Rating: mín. 45"
         ],
         "awards": [],
-        "cheapestCoins": 58070,
-        "cheapestPc": 56790,
+        "cheapestCoins": 56430,
+        "cheapestPc": 61930,
         "solutionUrl": null,
         "solutionUuid": null
       }
     ],
-    "cheapestTotal": 58070,
-    "cheapestTotalPc": 56790
+    "cheapestTotal": 56430,
+    "cheapestTotalPc": 61930
   },
   {
     "id": 5506,
     "name": "Premier League POTM November",
     "description": "Earn the Premier League jugador of the Month for November.",
-    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/es/27-117697142.53ec2e86b7c90cbcf88858e8559f5d71faa9ec514d2baa6f1456f08c2321b439.webp",
+    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117697142.9b39d2cc45cd8b78fb1d0fbe8aae815e95cf4a55380b11678b222fbf631aafd5.webp",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/278.png",
-    "cost": 67670,
-    "costPc": 65940,
-    "endTime": "2027-01-08T11:00:01.554470Z",
+    "cost": 65730,
+    "costPc": 71980,
+    "endTime": "2027-01-08T11:00:01.381256Z",
     "isNew": false,
     "isRepeatable": false,
     "isExpired": false,
@@ -1147,24 +1147,24 @@
           "Rating: mín. 45"
         ],
         "awards": [],
-        "cheapestCoins": 67670,
-        "cheapestPc": 65940,
+        "cheapestCoins": 65730,
+        "cheapestPc": 71980,
         "solutionUrl": null,
         "solutionUuid": null
       }
     ],
-    "cheapestTotal": 67670,
-    "cheapestTotalPc": 65940
+    "cheapestTotal": 65730,
+    "cheapestTotalPc": 71980
   },
   {
     "id": 5504,
     "name": "Bundesliga POTM November",
     "description": "Earn the Bundesliga jugador of the Month for November.",
-    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/es/27-84091511.5f6774cd347d0fa4730a90e1ec1e1c4aefad70e9d069f93d8db8ad87feece47a.webp",
+    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84091511.6d8fee6290bbe248c46193894ef1f0df06feca2e8b31ee44089036d554416830.webp",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/263.png",
-    "cost": 14680,
-    "costPc": 14480,
-    "endTime": "2027-01-07T15:00:01.539754Z",
+    "cost": 14440,
+    "costPc": 15740,
+    "endTime": "2027-01-07T15:00:01.367830Z",
     "isNew": false,
     "isRepeatable": false,
     "isExpired": false,
@@ -1188,24 +1188,24 @@
           "Rating: mín. 45"
         ],
         "awards": [],
-        "cheapestCoins": 14680,
-        "cheapestPc": 14480,
+        "cheapestCoins": 14440,
+        "cheapestPc": 15740,
         "solutionUrl": null,
         "solutionUuid": null
       }
     ],
-    "cheapestTotal": 14680,
-    "cheapestTotalPc": 14480
+    "cheapestTotal": 14440,
+    "cheapestTotalPc": 15740
   },
   {
     "id": 5503,
     "name": "Serie A POTM November",
     "description": "Earn the Serie A jugador of the Month for November.",
-    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/es/27-134449175.0c53e81706de6e20e884f651d85a4932466857f309564ce006f099c1ef3914b1.webp",
+    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-134449175.f115ec19a0edf6a73723328d168801732344669d4776346268367bb079cd1556.webp",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/264.png",
-    "cost": 45550,
-    "costPc": 44270,
-    "endTime": "2027-01-07T13:00:01.547181Z",
+    "cost": 44175,
+    "costPc": 48330,
+    "endTime": "2027-01-07T13:00:01.373872Z",
     "isNew": false,
     "isRepeatable": false,
     "isExpired": false,
@@ -1229,24 +1229,24 @@
           "Rating: mín. 45"
         ],
         "awards": [],
-        "cheapestCoins": 45550,
-        "cheapestPc": 44270,
+        "cheapestCoins": 44175,
+        "cheapestPc": 48330,
         "solutionUrl": null,
         "solutionUuid": null
       }
     ],
-    "cheapestTotal": 45550,
-    "cheapestTotalPc": 44270
+    "cheapestTotal": 44175,
+    "cheapestTotalPc": 48330
   },
   {
     "id": 5499,
     "name": "Liga F POTM November",
     "description": "Earn the Liga F jugador of the Month for November.",
-    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/es/27-50559017.b38fcad9d424e66815e85d0439c7ee055d0a215fff25f7f2b6e01585fb4df2f6.webp",
+    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50559017.a433592ac2a7d5d89728dd173c8376863a2069bbfc2973096da2c0078773b093.webp",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/252.png",
-    "cost": 17600,
-    "costPc": 17390,
-    "endTime": "2027-01-05T18:00:01.496501Z",
+    "cost": 17050,
+    "costPc": 18930,
+    "endTime": "2027-01-05T18:00:01.328723Z",
     "isNew": false,
     "isRepeatable": false,
     "isExpired": false,
@@ -1270,24 +1270,24 @@
           "Rating: mín. 45"
         ],
         "awards": [],
-        "cheapestCoins": 17600,
-        "cheapestPc": 17390,
+        "cheapestCoins": 17050,
+        "cheapestPc": 18930,
         "solutionUrl": null,
         "solutionUuid": null
       }
     ],
-    "cheapestTotal": 17600,
-    "cheapestTotalPc": 17390
+    "cheapestTotal": 17050,
+    "cheapestTotalPc": 18930
   },
   {
     "id": 5488,
     "name": "Kolo Touré",
     "description": "Build towards earning PL Barclaysmen Hero Kolo Touré, bundled with a 7-Match Loan PL Barclaysmen Icon Yaya Touré!",
-    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/es/27-67228016.e2a3f7644b0b018970e694e4b0745e28c5df341a6fcf468c019e46c9aa406889.webp",
+    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67228016.f297ce9687413c58521467d2b7470c0f09d440008d4e4d745833d8890c299f92.webp",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/249.png",
-    "cost": 212420,
-    "costPc": 208210,
-    "endTime": "2026-12-18T18:00:01.489231Z",
+    "cost": 206490,
+    "costPc": 227250,
+    "endTime": "2026-12-18T18:00:01.319762Z",
     "isNew": false,
     "isRepeatable": false,
     "isExpired": false,
@@ -1313,8 +1313,8 @@
         "awards": [
           "Jugador: Yaya Touré 90"
         ],
-        "cheapestCoins": 19480,
-        "cheapestPc": 19310,
+        "cheapestCoins": 19230,
+        "cheapestPc": 21030,
         "solutionUrl": null,
         "solutionUuid": null
       },
@@ -1327,8 +1327,8 @@
         "awards": [
           "Large oro sobre"
         ],
-        "cheapestCoins": 96470,
-        "cheapestPc": 94450,
+        "cheapestCoins": 93630,
+        "cheapestPc": 103110,
         "solutionUrl": null,
         "solutionUuid": null
       },
@@ -1341,24 +1341,24 @@
         "awards": [
           "Large oro sobre"
         ],
-        "cheapestCoins": 96470,
-        "cheapestPc": 94450,
+        "cheapestCoins": 93630,
+        "cheapestPc": 103110,
         "solutionUrl": null,
         "solutionUuid": null
       }
     ],
-    "cheapestTotal": 212420,
-    "cheapestTotalPc": 208210
+    "cheapestTotal": 206490,
+    "cheapestTotalPc": 227250
   },
   {
     "id": 5485,
     "name": "LALIGA POTM November",
     "description": "Earn the LALIGA jugador of the Month for November.",
-    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/es/27-117515210.734a65a3389239655c5eff938dc8d9ce5798448b6f43e5c16a7d390f59d1b87a.webp",
+    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117515210.781ded901d58e90b3022c4fd8239b96a107f3f0387518cd1ecad9cf3894e23e6.webp",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/247.png",
-    "cost": 23200,
-    "costPc": 23160,
-    "endTime": "2027-01-01T17:00:01.482134Z",
+    "cost": 22475,
+    "costPc": 25200,
+    "endTime": "2027-01-01T17:00:01.307059Z",
     "isNew": false,
     "isRepeatable": false,
     "isExpired": false,
@@ -1382,24 +1382,24 @@
           "Rating: mín. 45"
         ],
         "awards": [],
-        "cheapestCoins": 23200,
-        "cheapestPc": 23160,
+        "cheapestCoins": 22475,
+        "cheapestPc": 25200,
         "solutionUrl": null,
         "solutionUuid": null
       }
     ],
-    "cheapestTotal": 23200,
-    "cheapestTotalPc": 23160
+    "cheapestTotal": 22475,
+    "cheapestTotalPc": 25200
   },
   {
     "id": 5466,
     "name": "Philipp Lahm",
     "description": "Earn a special Thunderstruck Icon Philipp Lahm.",
-    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/es/27-84008019.ed897c3835587927f99b92d3efd8b9632cdc83c7d098b3b648de195e5db3fcdd.webp",
+    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84008019.97a6071702d943408c0cb4f3aa4dbd40bcd72a437f0039418f465dfba36b43f2.webp",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/232.png",
-    "cost": 333880,
-    "costPc": 326690,
-    "endTime": "2026-12-20T18:00:01.148439Z",
+    "cost": 324145,
+    "costPc": 356630,
+    "endTime": "2026-12-20T18:00:00.910850Z",
     "isNew": false,
     "isRepeatable": false,
     "isExpired": false,
@@ -1425,8 +1425,8 @@
         "awards": [
           "Large oro sobre"
         ],
-        "cheapestCoins": 96470,
-        "cheapestPc": 94450,
+        "cheapestCoins": 93630,
+        "cheapestPc": 103110,
         "solutionUrl": null,
         "solutionUuid": null
       },
@@ -1439,8 +1439,8 @@
         "awards": [
           "Large oro sobre"
         ],
-        "cheapestCoins": 96470,
-        "cheapestPc": 94450,
+        "cheapestCoins": 93630,
+        "cheapestPc": 103110,
         "solutionUrl": null,
         "solutionUuid": null
       },
@@ -1453,8 +1453,8 @@
         "awards": [
           "Large oro sobre"
         ],
-        "cheapestCoins": 96470,
-        "cheapestPc": 94450,
+        "cheapestCoins": 93630,
+        "cheapestPc": 103110,
         "solutionUrl": null,
         "solutionUuid": null
       },
@@ -1467,24 +1467,24 @@
         "awards": [
           "oro sobre"
         ],
-        "cheapestCoins": 44470,
-        "cheapestPc": 43340,
+        "cheapestCoins": 43255,
+        "cheapestPc": 47300,
         "solutionUrl": null,
         "solutionUuid": null
       }
     ],
-    "cheapestTotal": 333880,
-    "cheapestTotalPc": 326690
+    "cheapestTotal": 324145,
+    "cheapestTotalPc": 356630
   },
   {
     "id": 5444,
     "name": "Roberto Baggio",
     "description": "Earn a special Thunderstruck Icon Roberto Baggio.",
-    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/es/27-83887194.2de3eeae68ca73665a72d8b08a0869057e8883f27d003ab12b2a26b364b8f246.webp",
+    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-83887194.3215273dc52874273bd558c8d85a0f99d0bead2bb6f09575cfa134ed7a57edbf.webp",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/221.png",
-    "cost": 289410,
-    "costPc": 283350,
-    "endTime": "2026-12-18T18:00:01.111698Z",
+    "cost": 280890,
+    "costPc": 309330,
+    "endTime": "2026-12-18T18:00:00.889619Z",
     "isNew": false,
     "isRepeatable": false,
     "isExpired": false,
@@ -1510,8 +1510,8 @@
         "awards": [
           "Large oro sobre"
         ],
-        "cheapestCoins": 96470,
-        "cheapestPc": 94450,
+        "cheapestCoins": 93630,
+        "cheapestPc": 103110,
         "solutionUrl": null,
         "solutionUuid": null
       },
@@ -1524,8 +1524,8 @@
         "awards": [
           "Large oro sobre"
         ],
-        "cheapestCoins": 96470,
-        "cheapestPc": 94450,
+        "cheapestCoins": 93630,
+        "cheapestPc": 103110,
         "solutionUrl": null,
         "solutionUuid": null
       },
@@ -1538,24 +1538,24 @@
         "awards": [
           "Large oro sobre"
         ],
-        "cheapestCoins": 96470,
-        "cheapestPc": 94450,
+        "cheapestCoins": 93630,
+        "cheapestPc": 103110,
         "solutionUrl": null,
         "solutionUuid": null
       }
     ],
-    "cheapestTotal": 289410,
-    "cheapestTotalPc": 283350
+    "cheapestTotal": 280890,
+    "cheapestTotalPc": 309330
   },
   {
     "id": 5426,
     "name": "Ligue 1 POTM October",
     "description": "Earn the Ligue 1 jugador of the Month for October.",
-    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/es/27-134468898.4716581afce23a5e1b5c8e766e11066e3e17a99133af98aa339b810c79f21be4.webp",
+    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-134468898.a26dd789a3ac00a4940141ce6078dac7e5bf2542b57dfcd7e3de56b3759c14ec.webp",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/149.png",
-    "cost": 11670,
-    "costPc": 11710,
-    "endTime": "2026-12-22T15:00:01.467652Z",
+    "cost": 11480,
+    "costPc": 12810,
+    "endTime": "2026-12-22T15:00:01.287558Z",
     "isNew": false,
     "isRepeatable": false,
     "isExpired": false,
@@ -1579,24 +1579,24 @@
           "Rating: mín. 45"
         ],
         "awards": [],
-        "cheapestCoins": 11670,
-        "cheapestPc": 11710,
+        "cheapestCoins": 11480,
+        "cheapestPc": 12810,
         "solutionUrl": null,
         "solutionUuid": null
       }
     ],
-    "cheapestTotal": 11670,
-    "cheapestTotalPc": 11710
+    "cheapestTotal": 11480,
+    "cheapestTotalPc": 12810
   },
   {
     "id": 5383,
     "name": "Gallery Milestone SBC",
     "description": "Complete challenges to earn equipo Foundations jugadores, and a equipo Foundations Paula León as a group reward.",
-    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/es/27-50610301.867c1bafb45fd5aa1e4aedac1bea4a8036fa455632cd8eb31607cc66749f7e36.webp",
+    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50610301.31aa65da73e3a656bb2c7fa958efed7a0f7be39dcfb1454c2320e5c157f87fac.webp",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/153.png",
     "cost": 50050,
     "costPc": 50050,
-    "endTime": "2035-08-31T18:00:00.212743Z",
+    "endTime": "2035-08-31T18:00:00.198382Z",
     "isNew": false,
     "isRepeatable": false,
     "isExpired": false,
@@ -1624,8 +1624,8 @@
         ],
         "cheapestCoins": 7150,
         "cheapestPc": 7150,
-        "solutionUrl": "https://www.fut.gg/27/squad-builder/fb792d48-b36d-4bef-9c8e-8da8febe3bad/",
-        "solutionUuid": "fb792d48-b36d-4bef-9c8e-8da8febe3bad"
+        "solutionUrl": "https://www.fut.gg/27/squad-builder/5541e8ca-d6c1-4154-b53b-017b8e7e1abb/",
+        "solutionUuid": "5541e8ca-d6c1-4154-b53b-017b8e7e1abb"
       },
       {
         "name": "Aitana Zumárraga",
@@ -1638,8 +1638,8 @@
         ],
         "cheapestCoins": 7150,
         "cheapestPc": 7150,
-        "solutionUrl": "https://www.fut.gg/27/squad-builder/0f11551d-176a-4f75-8b9e-5d2c1641b51b/",
-        "solutionUuid": "0f11551d-176a-4f75-8b9e-5d2c1641b51b"
+        "solutionUrl": "https://www.fut.gg/27/squad-builder/f2af0939-147b-431d-a4b6-d82be2ec27c9/",
+        "solutionUuid": "f2af0939-147b-431d-a4b6-d82be2ec27c9"
       },
       {
         "name": "Thirsa De Meester",
@@ -1652,8 +1652,8 @@
         ],
         "cheapestCoins": 7150,
         "cheapestPc": 7150,
-        "solutionUrl": "https://www.fut.gg/27/squad-builder/c4cddc6e-ec73-4c05-8fec-074792dfdc99/",
-        "solutionUuid": "c4cddc6e-ec73-4c05-8fec-074792dfdc99"
+        "solutionUrl": "https://www.fut.gg/27/squad-builder/95a06a8b-2c06-489b-806c-d3af0474570d/",
+        "solutionUuid": "95a06a8b-2c06-489b-806c-d3af0474570d"
       },
       {
         "name": "Claire Lelarge",
@@ -1666,8 +1666,8 @@
         ],
         "cheapestCoins": 7150,
         "cheapestPc": 7150,
-        "solutionUrl": "https://www.fut.gg/27/squad-builder/e4420fae-913b-4b27-86cf-5ea387fa7382/",
-        "solutionUuid": "e4420fae-913b-4b27-86cf-5ea387fa7382"
+        "solutionUrl": "https://www.fut.gg/27/squad-builder/06848103-830e-4aa0-9821-25105df66c48/",
+        "solutionUuid": "06848103-830e-4aa0-9821-25105df66c48"
       },
       {
         "name": "Ana González",
@@ -1680,8 +1680,8 @@
         ],
         "cheapestCoins": 7150,
         "cheapestPc": 7150,
-        "solutionUrl": "https://www.fut.gg/27/squad-builder/9b729717-9a03-4189-ae81-3abb2402be82/",
-        "solutionUuid": "9b729717-9a03-4189-ae81-3abb2402be82"
+        "solutionUrl": "https://www.fut.gg/27/squad-builder/b4e192c9-d3e0-4d95-9e7a-c5b04745da45/",
+        "solutionUuid": "b4e192c9-d3e0-4d95-9e7a-c5b04745da45"
       },
       {
         "name": "Raiderlin Carrasco",
@@ -1694,8 +1694,8 @@
         ],
         "cheapestCoins": 7150,
         "cheapestPc": 7150,
-        "solutionUrl": "https://www.fut.gg/27/squad-builder/2221ba64-9004-4eb3-a0a6-0316ace31051/",
-        "solutionUuid": "2221ba64-9004-4eb3-a0a6-0316ace31051"
+        "solutionUrl": "https://www.fut.gg/27/squad-builder/26bbd9b0-7205-4357-ba31-67a61129279f/",
+        "solutionUuid": "26bbd9b0-7205-4357-ba31-67a61129279f"
       },
       {
         "name": "Miku Kojima",
@@ -1708,8 +1708,8 @@
         ],
         "cheapestCoins": 7150,
         "cheapestPc": 7150,
-        "solutionUrl": "https://www.fut.gg/27/squad-builder/66406bea-768e-42ae-aa48-9b870b6c7f8c/",
-        "solutionUuid": "66406bea-768e-42ae-aa48-9b870b6c7f8c"
+        "solutionUrl": "https://www.fut.gg/27/squad-builder/251b8e12-843c-40f4-bcc1-fcbc02634e41/",
+        "solutionUuid": "251b8e12-843c-40f4-bcc1-fcbc02634e41"
       }
     ],
     "cheapestTotal": 50050,
@@ -1719,11 +1719,11 @@
     "id": 5368,
     "name": "Liga F POTM October",
     "description": "Earn the Liga F jugador of the Month for October.",
-    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/es/27-50403797.a5291b4e5c72a0dde4bf49121f4152b32678aef065acb69eaaf78c5c41866b72.webp",
+    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50403797.e7f7d8a6ca2636d832c9dd515397b59d74814ae9e7acfd72c7dc45d8cd7dc83e.webp",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/121.png",
-    "cost": 13600,
-    "costPc": 13680,
-    "endTime": "2026-12-28T17:00:01.460378Z",
+    "cost": 13175,
+    "costPc": 14960,
+    "endTime": "2026-12-28T17:00:01.265974Z",
     "isNew": false,
     "isRepeatable": false,
     "isExpired": false,
@@ -1747,24 +1747,24 @@
           "Rating: mín. 45"
         ],
         "awards": [],
-        "cheapestCoins": 13600,
-        "cheapestPc": 13680,
+        "cheapestCoins": 13175,
+        "cheapestPc": 14960,
         "solutionUrl": null,
         "solutionUuid": null
       }
     ],
-    "cheapestTotal": 13600,
-    "cheapestTotalPc": 13680
+    "cheapestTotal": 13175,
+    "cheapestTotalPc": 14960
   },
   {
     "id": 5263,
     "name": "Intro to Player SBCs",
     "description": "Complete the Intro to jugador SBCs to earn equipo Foundations Cristian Espinoza.",
-    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/es/27-50558033.a8ce4432d52227084c1b7e37e193562e5bc49aab79b5ccab133ab8d42cd7698d.webp",
+    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50558033.6f5ecad666e298fecbfc0113a4c6ed0493bd1c7a7a13829c9c34af9abb375582.webp",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/20.png",
-    "cost": 4000,
-    "costPc": 3940,
-    "endTime": "2035-08-31T17:00:01.058654Z",
+    "cost": 3875,
+    "costPc": 4300,
+    "endTime": "2035-08-31T17:00:00.820364Z",
     "isNew": false,
     "isRepeatable": false,
     "isExpired": false,
@@ -1788,14 +1788,14 @@
           "Rating: mín. 45"
         ],
         "awards": [],
-        "cheapestCoins": 4000,
-        "cheapestPc": 3940,
+        "cheapestCoins": 3875,
+        "cheapestPc": 4300,
         "solutionUrl": null,
         "solutionUuid": null
       }
     ],
-    "cheapestTotal": 4000,
-    "cheapestTotalPc": 3940
+    "cheapestTotal": 3875,
+    "cheapestTotalPc": 4300
   },
   {
     "id": 5254,
@@ -1805,7 +1805,7 @@
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/6.png",
     "cost": 7150,
     "costPc": 7150,
-    "endTime": "2035-08-20T17:00:00.400515Z",
+    "endTime": "2035-08-20T17:00:00.349611Z",
     "isNew": false,
     "isRepeatable": true,
     "isExpired": false,
@@ -1825,8 +1825,8 @@
         "awards": [],
         "cheapestCoins": 7150,
         "cheapestPc": 7150,
-        "solutionUrl": "https://www.fut.gg/27/squad-builder/b4e811ce-2a16-4325-a831-c24d221f30e0/",
-        "solutionUuid": "b4e811ce-2a16-4325-a831-c24d221f30e0"
+        "solutionUrl": "https://www.fut.gg/27/squad-builder/949f922b-e22b-42df-9930-99f4acbed6d5/",
+        "solutionUuid": "949f922b-e22b-42df-9930-99f4acbed6d5"
       }
     ],
     "cheapestTotal": 7150,
@@ -1840,7 +1840,7 @@
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/5.png",
     "cost": 2200,
     "costPc": 2200,
-    "endTime": "2035-08-20T11:00:01.241821Z",
+    "endTime": "2035-08-20T11:00:00.797355Z",
     "isNew": false,
     "isRepeatable": true,
     "isExpired": false,
@@ -1875,7 +1875,7 @@
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/4.png",
     "cost": 2200,
     "costPc": 2200,
-    "endTime": "2035-08-20T17:00:00.771686Z",
+    "endTime": "2035-08-20T17:00:00.503282Z",
     "isNew": false,
     "isRepeatable": true,
     "isExpired": false,
@@ -1908,9 +1908,9 @@
     "description": "Complete these Puzzle-based challenges to earn rewards.",
     "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/10.png",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/10.png",
-    "cost": 18300,
-    "costPc": 19250,
-    "endTime": "2035-08-31T17:00:00.296876Z",
+    "cost": 18050,
+    "costPc": 19100,
+    "endTime": "2035-08-31T17:00:00.966444Z",
     "isNew": false,
     "isRepeatable": false,
     "isExpired": false,
@@ -1935,10 +1935,10 @@
         "awards": [
           "pequeño Electrum sobre de jugadores"
         ],
-        "cheapestCoins": 7150,
-        "cheapestPc": 7250,
-        "solutionUrl": "https://www.fut.gg/27/squad-builder/333980fc-e8f2-42dc-be03-d2456a7d690e/",
-        "solutionUuid": "333980fc-e8f2-42dc-be03-d2456a7d690e"
+        "cheapestCoins": 7200,
+        "cheapestPc": 7400,
+        "solutionUrl": "https://www.fut.gg/27/squad-builder/cf0d5640-96d4-44bf-91f7-5739a0a1055a/",
+        "solutionUuid": "cf0d5640-96d4-44bf-91f7-5739a0a1055a"
       },
       {
         "name": "4 Leagues & 5 Nations",
@@ -1954,10 +1954,10 @@
         "awards": [
           "Large Electrum sobre de jugadores"
         ],
-        "cheapestCoins": 5100,
-        "cheapestPc": 5350,
-        "solutionUrl": "https://www.fut.gg/27/squad-builder/0ff900a2-db2b-4e75-a7a3-5b3abb09aa0f/",
-        "solutionUuid": "0ff900a2-db2b-4e75-a7a3-5b3abb09aa0f"
+        "cheapestCoins": 4700,
+        "cheapestPc": 5250,
+        "solutionUrl": "https://www.fut.gg/27/squad-builder/3f83e591-9f1f-4776-b53b-4b5be38dce76/",
+        "solutionUuid": "3f83e591-9f1f-4776-b53b-4b5be38dce76"
       },
       {
         "name": "5 Leagues & 6 Nations",
@@ -1972,14 +1972,14 @@
         "awards": [
           "pequeño oro sobre de jugadores"
         ],
-        "cheapestCoins": 6050,
-        "cheapestPc": 6650,
-        "solutionUrl": "https://www.fut.gg/27/squad-builder/783ba2d6-63a1-4617-825f-ae8387e2fd93/",
-        "solutionUuid": "783ba2d6-63a1-4617-825f-ae8387e2fd93"
+        "cheapestCoins": 6150,
+        "cheapestPc": 6450,
+        "solutionUrl": "https://www.fut.gg/27/squad-builder/59e1b625-2155-4b34-8599-002986a8f584/",
+        "solutionUuid": "59e1b625-2155-4b34-8599-002986a8f584"
       }
     ],
-    "cheapestTotal": 18300,
-    "cheapestTotalPc": 19250
+    "cheapestTotal": 18050,
+    "cheapestTotalPc": 19100
   },
   {
     "id": 5250,
@@ -1987,9 +1987,9 @@
     "description": "Submit 1,250 Score to earn Rewards.",
     "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/9.png",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/9.png",
-    "cost": 2300,
+    "cost": 2285,
     "costPc": 2300,
-    "endTime": "2035-08-20T17:00:01.050920Z",
+    "endTime": "2035-08-20T17:00:00.788140Z",
     "isNew": false,
     "isRepeatable": true,
     "isExpired": false,
@@ -2007,13 +2007,13 @@
           "Rating: mín. 83"
         ],
         "awards": [],
-        "cheapestCoins": 2300,
+        "cheapestCoins": 2285,
         "cheapestPc": 2300,
         "solutionUrl": null,
         "solutionUuid": null
       }
     ],
-    "cheapestTotal": 2300,
+    "cheapestTotal": 2285,
     "cheapestTotalPc": 2300
   },
   {
@@ -2024,7 +2024,7 @@
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/8.png",
     "cost": 2150,
     "costPc": 2150,
-    "endTime": "2035-08-20T17:00:01.012328Z",
+    "endTime": "2035-08-20T17:00:00.766522Z",
     "isNew": false,
     "isRepeatable": true,
     "isExpired": false,
@@ -2057,9 +2057,9 @@
     "description": "Submit any jugadores from your collection to earn rewards",
     "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/7.png",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/7.png",
-    "cost": 8045,
-    "costPc": 8090,
-    "endTime": "2035-08-20T17:00:00.969604Z",
+    "cost": 7985,
+    "costPc": 8030,
+    "endTime": "2035-08-20T17:00:00.758434Z",
     "isNew": false,
     "isRepeatable": false,
     "isExpired": false,
@@ -2093,8 +2093,8 @@
         "awards": [
           "oro sobre"
         ],
-        "cheapestCoins": 795,
-        "cheapestPc": 840,
+        "cheapestCoins": 735,
+        "cheapestPc": 780,
         "solutionUrl": null,
         "solutionUuid": null
       },
@@ -2127,8 +2127,8 @@
         "solutionUuid": null
       }
     ],
-    "cheapestTotal": 8045,
-    "cheapestTotalPc": 8090
+    "cheapestTotal": 7985,
+    "cheapestTotalPc": 8030
   },
   {
     "id": 5247,
@@ -2136,9 +2136,9 @@
     "description": "Complete these Upgrade-based challenges to earn rewards. ",
     "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/3.png",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/3.png",
-    "cost": 12250,
-    "costPc": 13600,
-    "endTime": "2035-08-20T17:00:00.147455Z",
+    "cost": 13100,
+    "costPc": 12500,
+    "endTime": "2035-08-20T17:00:00.749143Z",
     "isNew": false,
     "isRepeatable": false,
     "isExpired": false,
@@ -2160,7 +2160,7 @@
           "Large plata sobre de jugadores"
         ],
         "cheapestCoins": 2200,
-        "cheapestPc": 2350,
+        "cheapestPc": 2200,
         "solutionUrl": "https://www.fut.gg/27/squad-builder/16e92367-fa26-4c24-b75e-db263a3baffd/",
         "solutionUuid": "16e92367-fa26-4c24-b75e-db263a3baffd"
       },
@@ -2173,10 +2173,10 @@
         "awards": [
           "oro sobre"
         ],
-        "cheapestCoins": 2900,
-        "cheapestPc": 3900,
-        "solutionUrl": "https://www.fut.gg/27/squad-builder/8083e0d4-f621-4859-8339-311b1102f094/",
-        "solutionUuid": "8083e0d4-f621-4859-8339-311b1102f094"
+        "cheapestCoins": 3750,
+        "cheapestPc": 3150,
+        "solutionUrl": "https://www.fut.gg/27/squad-builder/615407c7-5cdb-46c8-886c-f6634dd21773/",
+        "solutionUuid": "615407c7-5cdb-46c8-886c-f6634dd21773"
       },
       {
         "name": "Raw Power",
@@ -2190,13 +2190,13 @@
           "Large oro sobre"
         ],
         "cheapestCoins": 7150,
-        "cheapestPc": 7350,
-        "solutionUrl": "https://www.fut.gg/27/squad-builder/3a903c52-d2a5-48f3-a4de-dfee258b576d/",
-        "solutionUuid": "3a903c52-d2a5-48f3-a4de-dfee258b576d"
+        "cheapestPc": 7150,
+        "solutionUrl": "https://www.fut.gg/27/squad-builder/e3a5a294-c512-417b-902b-64c231c82147/",
+        "solutionUuid": "e3a5a294-c512-417b-902b-64c231c82147"
       }
     ],
-    "cheapestTotal": 12250,
-    "cheapestTotalPc": 13600
+    "cheapestTotal": 13100,
+    "cheapestTotalPc": 12500
   },
   {
     "id": 5246,
@@ -2204,9 +2204,9 @@
     "description": "Complete these OVR-based challenges to earn rewards. ",
     "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/1.png",
     "iconUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=400/2027/sbcs/1.png",
-    "cost": 4550,
-    "costPc": 4700,
-    "endTime": "2035-08-20T17:00:00.138556Z",
+    "cost": 4300,
+    "costPc": 4800,
+    "endTime": "2035-08-20T17:00:00.735560Z",
     "isNew": false,
     "isRepeatable": false,
     "isExpired": false,
@@ -2243,8 +2243,8 @@
         "awards": [
           "plata sobre"
         ],
-        "cheapestCoins": 700,
-        "cheapestPc": 800,
+        "cheapestCoins": 600,
+        "cheapestPc": 750,
         "solutionUrl": "https://www.fut.gg/27/squad-builder/ec2514b1-0459-4cca-8709-9b955f85c8d6/",
         "solutionUuid": "ec2514b1-0459-4cca-8709-9b955f85c8d6"
       },
@@ -2259,8 +2259,8 @@
         "awards": [
           "oro sobre"
         ],
-        "cheapestCoins": 1000,
-        "cheapestPc": 1100,
+        "cheapestCoins": 900,
+        "cheapestPc": 1250,
         "solutionUrl": "https://www.fut.gg/27/squad-builder/6282c225-880f-4c71-a37c-8ae31a0b4ec0/",
         "solutionUuid": "6282c225-880f-4c71-a37c-8ae31a0b4ec0"
       },
@@ -2275,13 +2275,13 @@
         "awards": [
           "x2 oro sobre de jugadores"
         ],
-        "cheapestCoins": 2650,
+        "cheapestCoins": 2600,
         "cheapestPc": 2600,
         "solutionUrl": "https://www.fut.gg/27/squad-builder/808f0976-fb2f-44a4-9cb6-175cf48def6a/",
         "solutionUuid": "808f0976-fb2f-44a4-9cb6-175cf48def6a"
       }
     ],
-    "cheapestTotal": 4550,
-    "cheapestTotalPc": 4700
+    "cheapestTotal": 4300,
+    "cheapestTotalPc": 4800
   }
 ]
