@@ -1,5 +1,86 @@
 [
   {
+    "eaId": 50571228,
+    "name": "Bremer",
+    "commonName": "Bremer",
+    "overall": 88,
+    "position": "CB",
+    "altPositions": [],
+    "pace": 86,
+    "shooting": 54,
+    "passing": 61,
+    "dribbling": 70,
+    "defending": 88,
+    "physical": 87,
+    "gkDiving": null,
+    "gkHandling": null,
+    "gkKicking": null,
+    "gkReflexes": null,
+    "gkSpeed": null,
+    "gkPositioning": null,
+    "club": "Juventus FC",
+    "league": "Serie A Enilive",
+    "nation": "Brazil",
+    "nationCode": null,
+    "cardType": "special",
+    "promo": "Winter Wildcards Red",
+    "promoOrder": 29961720,
+    "releaseDate": "2026-12-19T18:00:31.586Z",
+    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/player-item/27-50571228.5132881a1632250f31c4ef9574c076b76d1427eda885ee9e7ef7ce239bd23034.webp",
+    "cardBgImageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/rarities-level-0-large/59.27ae49bae65d1f73bec3fd21b2f0153cc2d0605da68442985ec0a94aa0a74b35.png",
+    "cardFullUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=500/2027/futgg-player-item-card/27-50571228.321e108fb1c3649c7c80016572854e3fc4e8cecd7a0202c19c61e3243c69662d.webp",
+    "skillMoves": 2,
+    "weakFoot": 3,
+    "foot": "Right",
+    "height": 187,
+    "game": "27",
+    "source": "futgg",
+    "sourceUrl": "https://www.fut.gg/players/239580-bremer/27-50571228/"
+  },
+  {
+    "eaId": 50545604,
+    "name": "Adama Traoré",
+    "commonName": "Adama Traoré",
+    "overall": 88,
+    "position": "ST",
+    "altPositions": [
+      "RM",
+      "LM",
+      "RW",
+      "LW"
+    ],
+    "pace": 93,
+    "shooting": 85,
+    "passing": 75,
+    "dribbling": 89,
+    "defending": 47,
+    "physical": 88,
+    "gkDiving": null,
+    "gkHandling": null,
+    "gkKicking": null,
+    "gkReflexes": null,
+    "gkSpeed": null,
+    "gkPositioning": null,
+    "club": "RC Deportivo",
+    "league": "LALIGA EA SPORTS",
+    "nation": "Spain",
+    "nationCode": null,
+    "cardType": "special",
+    "promo": "Winter Wildcards Red",
+    "promoOrder": 29961720,
+    "releaseDate": "2026-12-19T18:00:21.770Z",
+    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/player-item/27-50545604.dd2cbaa23c33c9a7f37c2715d09d922f624d87de7b075165f022f1c402d1b70b.webp",
+    "cardBgImageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/rarities-level-0-large/59.27ae49bae65d1f73bec3fd21b2f0153cc2d0605da68442985ec0a94aa0a74b35.png",
+    "cardFullUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=500/2027/futgg-player-item-card/27-50545604.f3c67e57d7ef5ea3a02f0072d8a5662cb4cf1f1ee5e69fd38101610ffd92bb63.webp",
+    "skillMoves": 4,
+    "weakFoot": 4,
+    "foot": "Right",
+    "height": 179,
+    "game": "27",
+    "source": "futgg",
+    "sourceUrl": "https://www.fut.gg/players/213956-adama-traore/27-50545604/"
+  },
+  {
     "eaId": 50604477,
     "name": "Ângelo",
     "commonName": "Ângelo",
@@ -42,8 +123,7 @@
     "height": 180,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/272829-angelo-gabriel-borges-damaceno-angelo/27-50604477/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/272829-angelo-gabriel-borges-damaceno-angelo/27-50604477/"
   },
   {
     "eaId": 50520025,
@@ -84,8 +164,7 @@
     "height": 183,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/188377-kyle-walker/27-50520025/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/188377-kyle-walker/27-50520025/"
   },
   {
     "eaId": 100830721,
@@ -128,8 +207,7 @@
     "height": 174,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/167425-abedi-pele/27-100830721/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/167425-abedi-pele/27-100830721/"
   },
   {
     "eaId": 50402138,
@@ -172,8 +250,7 @@
     "height": 165,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/70490-alex-pfeiffer/27-50402138/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/70490-alex-pfeiffer/27-50402138/"
   },
   {
     "eaId": 100938046,
@@ -215,8 +292,7 @@
     "height": 171,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/274750-wesley-sneijder/27-100938046/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/274750-wesley-sneijder/27-100938046/"
   },
   {
     "eaId": 83887695,
@@ -256,8 +332,7 @@
     "height": 182,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/1615-lilian-thuram/27-83887695/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/1615-lilian-thuram/27-83887695/"
   },
   {
     "eaId": 100889597,
@@ -298,8 +373,7 @@
     "height": 170,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/226301-morgan/27-100889597/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/226301-morgan/27-100889597/"
   },
   {
     "eaId": 100853338,
@@ -341,8 +415,7 @@
     "height": 165,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/190042-diego-maradona/27-100853338/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/190042-diego-maradona/27-100853338/"
   },
   {
     "eaId": 50564304,
@@ -384,8 +457,7 @@
     "height": 184,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/232656-theo-hernandez/27-50564304/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/232656-theo-hernandez/27-50564304/"
   },
   {
     "eaId": 50566225,
@@ -423,8 +495,7 @@
     "height": 187,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/234577-diogo-costa/27-50566225/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/234577-diogo-costa/27-50566225/"
   },
   {
     "eaId": 50571466,
@@ -462,8 +533,7 @@
     "height": 187,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/239818-ruben-dias/27-50571466/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/239818-ruben-dias/27-50571466/"
   },
   {
     "eaId": 50585084,
@@ -506,8 +576,7 @@
     "height": 160,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/253436-ona-batlle/27-50585084/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/253436-ona-batlle/27-50585084/"
   },
   {
     "eaId": 151272790,
@@ -552,8 +621,7 @@
     "height": 186,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/277846-nicolas-paz-martinez-nico-paz/27-151272790/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/277846-nicolas-paz-martinez-nico-paz/27-151272790/"
   },
   {
     "eaId": 117666874,
@@ -598,8 +666,7 @@
     "height": 168,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/226362-louisa-necib/27-117666874/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/226362-louisa-necib/27-117666874/"
   },
   {
     "eaId": 50563126,
@@ -640,8 +707,7 @@
     "height": 174,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/231478-lautaro-martinez/27-50563126/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/231478-lautaro-martinez/27-50563126/"
   },
   {
     "eaId": 84115638,
@@ -681,8 +747,7 @@
     "height": 186,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/229558-dayot-upamecano/27-84115638/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/229558-dayot-upamecano/27-84115638/"
   },
   {
     "eaId": 50587844,
@@ -722,8 +787,7 @@
     "height": 188,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/256196-william-pacho/27-50587844/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/256196-william-pacho/27-50587844/"
   },
   {
     "eaId": 100927948,
@@ -767,8 +831,7 @@
     "height": 188,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/264652-bradley-barcola/27-100927948/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/264652-bradley-barcola/27-100927948/"
   },
   {
     "eaId": 84160830,
@@ -810,8 +873,7 @@
     "height": 171,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/274750-wesley-sneijder/27-84160830/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/274750-wesley-sneijder/27-84160830/"
   },
   {
     "eaId": 67110479,
@@ -852,8 +914,7 @@
     "height": 182,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/1615-lilian-thuram/27-67110479/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/1615-lilian-thuram/27-67110479/"
   },
   {
     "eaId": 100931809,
@@ -895,8 +956,7 @@
     "height": 173,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/268513-jairzinho/27-100931809/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/268513-jairzinho/27-100931809/"
   },
   {
     "eaId": 84053505,
@@ -938,8 +998,7 @@
     "height": 174,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/167425-abedi-pele/27-84053505/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/167425-abedi-pele/27-84053505/"
   },
   {
     "eaId": 117672805,
@@ -980,8 +1039,7 @@
     "height": 186,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/232293-victor-osimhen/27-117672805/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/232293-victor-osimhen/27-117672805/"
   },
   {
     "eaId": 117682358,
@@ -1023,8 +1081,7 @@
     "height": 167,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/241846-ewa-pajor/27-117682358/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/241846-ewa-pajor/27-117682358/"
   },
   {
     "eaId": 67340730,
@@ -1064,8 +1121,7 @@
     "height": 190,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/231866-rodri/27-67340730/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/231866-rodri/27-67340730/"
   },
   {
     "eaId": 50594972,
@@ -1105,8 +1161,7 @@
     "height": 176,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/263324-joe-snowdon/27-50594972/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/263324-joe-snowdon/27-50594972/"
   },
   {
     "eaId": 84112381,
@@ -1146,8 +1201,7 @@
     "height": 170,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/226301-morgan/27-84112381/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/226301-morgan/27-84112381/"
   },
   {
     "eaId": 50609075,
@@ -1192,8 +1246,7 @@
     "height": 193,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/277427-nico-oreilly/27-50609075/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/277427-nico-oreilly/27-50609075/"
   },
   {
     "eaId": 83886121,
@@ -1235,8 +1288,7 @@
     "height": 171,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/41-iniesta/27-83886121/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/41-iniesta/27-83886121/"
   },
   {
     "eaId": 84124519,
@@ -1276,8 +1328,7 @@
     "height": 186,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/238439-paolo-maldini/27-84124519/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/238439-paolo-maldini/27-84124519/"
   },
   {
     "eaId": 117660543,
@@ -1315,8 +1366,7 @@
     "height": 188,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/220031-oli-mcburnie/27-117660543/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/220031-oli-mcburnie/27-117660543/"
   },
   {
     "eaId": 84076122,
@@ -1358,8 +1408,7 @@
     "height": 165,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/190042-diego-maradona/27-84076122/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/190042-diego-maradona/27-84076122/"
   },
   {
     "eaId": 50597422,
@@ -1397,8 +1446,7 @@
     "height": 191,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/265774-koni-de-winter/27-50597422/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/265774-koni-de-winter/27-50597422/"
   },
   {
     "eaId": 50515546,
@@ -1440,8 +1488,7 @@
     "height": 180,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/183898-angel-di-maria/27-50515546/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/183898-angel-di-maria/27-50515546/"
   },
   {
     "eaId": 83897039,
@@ -1479,8 +1526,7 @@
     "height": 170,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/10959-pablo-cesar-aimar/27-83897039/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/10959-pablo-cesar-aimar/27-83897039/"
   },
   {
     "eaId": 50512667,
@@ -1521,8 +1567,7 @@
     "height": 171,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/181019-everton-ribeiro/27-50512667/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/181019-everton-ribeiro/27-50512667/"
   },
   {
     "eaId": 84154593,
@@ -1565,8 +1610,7 @@
     "height": 173,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/268513-jairzinho/27-84154593/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/268513-jairzinho/27-84154593/"
   },
   {
     "eaId": 50572401,
@@ -1606,8 +1650,7 @@
     "height": 181,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/240753-amine-gouiri/27-50572401/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/240753-amine-gouiri/27-50572401/"
   },
   {
     "eaId": 50586649,
@@ -1647,8 +1690,7 @@
     "height": 179,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/255001-nicolo-rovella/27-50586649/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/255001-nicolo-rovella/27-50586649/"
   },
   {
     "eaId": 50600182,
@@ -1692,8 +1734,7 @@
     "height": 187,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/268534-andy-diouf/27-50600182/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/268534-andy-diouf/27-50600182/"
   },
   {
     "eaId": 67384842,
@@ -1731,8 +1772,7 @@
     "height": 193,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/275978-petar-ratkov/27-67384842/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/275978-petar-ratkov/27-67384842/"
   },
   {
     "eaId": 50594594,
@@ -1770,8 +1810,7 @@
     "height": 193,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/262946-phil-harres/27-50594594/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/262946-phil-harres/27-50594594/"
   },
   {
     "eaId": 50583259,
@@ -1809,8 +1848,7 @@
     "height": 186,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/251611-gabriel-fernandez/27-50583259/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/251611-gabriel-fernandez/27-50583259/"
   },
   {
     "eaId": 67181023,
@@ -1853,8 +1891,7 @@
     "height": 180,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/72159-mikey-moore/27-67181023/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/72159-mikey-moore/27-67181023/"
   },
   {
     "eaId": 50578266,
@@ -1896,8 +1933,7 @@
     "height": 188,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/246618-adam-hlozek/27-50578266/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/246618-adam-hlozek/27-50578266/"
   },
   {
     "eaId": 50413104,
@@ -1935,8 +1971,7 @@
     "height": 165,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/81456-beata-olsson/27-50413104/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/81456-beata-olsson/27-50413104/"
   },
   {
     "eaId": 67384912,
@@ -1977,8 +2012,7 @@
     "height": 182,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/276048-matias-fernandez-pardo/27-67384912/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/276048-matias-fernandez-pardo/27-67384912/"
   },
   {
     "eaId": 50582871,
@@ -2016,8 +2050,7 @@
     "height": 185,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/251223-ricardo-pepi/27-50582871/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/251223-ricardo-pepi/27-50582871/"
   },
   {
     "eaId": 151254141,
@@ -2055,8 +2088,7 @@
     "height": 187,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/259197-nicolas-jackson/27-151254141/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/259197-nicolas-jackson/27-151254141/"
   },
   {
     "eaId": 50570138,
@@ -2098,8 +2130,7 @@
     "height": 171,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/238490-ilias-chair/27-50570138/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/238490-ilias-chair/27-50570138/"
   },
   {
     "eaId": 50603580,
@@ -2140,8 +2171,7 @@
     "height": 180,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/271932-thom-van-bergen/27-50603580/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/271932-thom-van-bergen/27-50603580/"
   },
   {
     "eaId": 50401685,
@@ -2182,8 +2212,7 @@
     "height": 186,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/70037-francis-onyeka/27-50401685/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/70037-francis-onyeka/27-50401685/"
   },
   {
     "eaId": 100925827,
@@ -2224,8 +2253,7 @@
     "height": 160,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/262531-claudia-pina/27-100925827/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/262531-claudia-pina/27-100925827/"
   },
   {
     "eaId": 50558958,
@@ -2265,8 +2293,7 @@
     "height": 176,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/227310-ada-martine-stolsmo-hegerberg/27-50558958/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/227310-ada-martine-stolsmo-hegerberg/27-50558958/"
   },
   {
     "eaId": 67360716,
@@ -2310,8 +2337,7 @@
     "height": 180,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/251852-karim-adeyemi/27-67360716/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/251852-karim-adeyemi/27-67360716/"
   },
   {
     "eaId": 50552150,
@@ -2351,8 +2377,7 @@
     "height": 177,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/220502-mattia-zaccagni/27-50552150/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/220502-mattia-zaccagni/27-50552150/"
   },
   {
     "eaId": 67360241,
@@ -2393,8 +2418,7 @@
     "height": 178,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/251377-rodrigo-zalazar/27-67360241/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/251377-rodrigo-zalazar/27-67360241/"
   },
   {
     "eaId": 117663177,
@@ -2434,8 +2458,7 @@
     "height": 178,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/222665-martin-odegaard/27-117663177/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/222665-martin-odegaard/27-117663177/"
   },
   {
     "eaId": 50600288,
@@ -2477,8 +2500,7 @@
     "height": 168,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/268640-laurie-cance/27-50600288/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/268640-laurie-cance/27-50600288/"
   },
   {
     "eaId": 50611205,
@@ -2520,8 +2542,7 @@
     "height": 176,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/279557-mahamadou-nagida/27-50611205/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/279557-mahamadou-nagida/27-50611205/"
   },
   {
     "eaId": 50601712,
@@ -2559,8 +2580,7 @@
     "height": 190,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/270064-ilario-monterisi/27-50601712/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/270064-ilario-monterisi/27-50601712/"
   },
   {
     "eaId": 50564011,
@@ -2598,8 +2618,7 @@
     "height": 188,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/232363-milan-skriniar/27-50564011/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/232363-milan-skriniar/27-50564011/"
   },
   {
     "eaId": 50407850,
@@ -2637,8 +2656,7 @@
     "height": 187,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/76202-stefan-lefter/27-50407850/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/76202-stefan-lefter/27-50407850/"
   },
   {
     "eaId": 50412366,
@@ -2676,8 +2694,7 @@
     "height": 185,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/80718-theo-folgado/27-50412366/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/80718-theo-folgado/27-50412366/"
   },
   {
     "eaId": 50609185,
@@ -2715,8 +2732,7 @@
     "height": 188,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/277537-bernardo-de-souza-natan/27-50609185/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/277537-bernardo-de-souza-natan/27-50609185/"
   },
   {
     "eaId": 50580198,
@@ -2756,8 +2772,7 @@
     "height": 183,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/248550-vivian/27-50580198/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/248550-vivian/27-50580198/"
   },
   {
     "eaId": 50417596,
@@ -2797,8 +2812,7 @@
     "height": 187,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/85948-soufian-gouram/27-50417596/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/85948-soufian-gouram/27-50417596/"
   },
   {
     "eaId": 50417051,
@@ -2838,8 +2852,7 @@
     "height": 175,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/85403-daniel-nnodim/27-50417051/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/85403-daniel-nnodim/27-50417051/"
   },
   {
     "eaId": 50560283,
@@ -2877,8 +2890,7 @@
     "height": 182,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/228635-borja-mayoral/27-50560283/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/228635-borja-mayoral/27-50560283/"
   },
   {
     "eaId": 50609445,
@@ -2918,8 +2930,7 @@
     "height": 175,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/277797-marcos-leonardo-santos-almeida-marcos-leonardo/27-50609445/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/277797-marcos-leonardo-santos-almeida-marcos-leonardo/27-50609445/"
   },
   {
     "eaId": 50590614,
@@ -2961,8 +2972,7 @@
     "height": 182,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/258966-andrea-cambiaso/27-50590614/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/258966-andrea-cambiaso/27-50590614/"
   },
   {
     "eaId": 50411818,
@@ -3004,8 +3014,7 @@
     "height": 178,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/80170-wesley-vinicius-franca-lima-wesley/27-50411818/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/80170-wesley-vinicius-franca-lima-wesley/27-50411818/"
   },
   {
     "eaId": 50609932,
@@ -3045,8 +3054,7 @@
     "height": 192,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/278284-mohamadou-kante/27-50609932/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/278284-mohamadou-kante/27-50609932/"
   },
   {
     "eaId": 50411796,
@@ -3084,8 +3092,7 @@
     "height": 191,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/80148-jerolldino-bergraaf/27-50411796/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/80148-jerolldino-bergraaf/27-50411796/"
   },
   {
     "eaId": 50570544,
@@ -3127,8 +3134,7 @@
     "height": 173,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/238896-pepe/27-50570544/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/238896-pepe/27-50570544/"
   },
   {
     "eaId": 50410885,
@@ -3169,8 +3175,7 @@
     "height": 173,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/79237-oskar-kubiak/27-50410885/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/79237-oskar-kubiak/27-50410885/"
   },
   {
     "eaId": 50599242,
@@ -3211,8 +3216,7 @@
     "height": 183,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/267594-david-jurasek/27-50599242/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/267594-david-jurasek/27-50599242/"
   },
   {
     "eaId": 50594853,
@@ -3256,8 +3260,7 @@
     "height": 186,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/263205-baris-alper-yilmaz/27-50594853/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/263205-baris-alper-yilmaz/27-50594853/"
   },
   {
     "eaId": 50586199,
@@ -3295,8 +3298,7 @@
     "height": 176,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/254551-georges-mikautadze/27-50586199/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/254551-georges-mikautadze/27-50586199/"
   },
   {
     "eaId": 117645482,
@@ -3338,8 +3340,7 @@
     "height": 181,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/204970-florian-thauvin/27-117645482/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/204970-florian-thauvin/27-117645482/"
   },
   {
     "eaId": 83911500,
@@ -3379,8 +3380,7 @@
     "height": 184,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/25420-claudio-pizarro/27-83911500/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/25420-claudio-pizarro/27-83911500/"
   },
   {
     "eaId": 168003907,
@@ -3420,8 +3420,7 @@
     "height": 182,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/231747-kylian-mbappe/27-168003907/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/231747-kylian-mbappe/27-168003907/"
   },
   {
     "eaId": 83896784,
@@ -3459,8 +3458,7 @@
     "height": 188,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/10704-roy-makaay/27-83896784/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/10704-roy-makaay/27-83896784/"
   },
   {
     "eaId": 50418607,
@@ -3502,8 +3500,7 @@
     "height": 178,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/86959-yunus-unal/27-50418607/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/86959-yunus-unal/27-50418607/"
   },
   {
     "eaId": 50418553,
@@ -3544,8 +3541,7 @@
     "height": 175,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/86905-joel-matondo/27-50418553/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/86905-joel-matondo/27-50418553/"
   },
   {
     "eaId": 50419287,
@@ -3583,8 +3579,7 @@
     "height": 185,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/87639-david-garden/27-50419287/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/87639-david-garden/27-50419287/"
   },
   {
     "eaId": 50592859,
@@ -3622,8 +3617,7 @@
     "height": 190,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/261211-mike-fondop/27-50592859/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/261211-mike-fondop/27-50592859/"
   },
   {
     "eaId": 50610486,
@@ -3664,88 +3658,6 @@
     "height": 175,
     "game": "27",
     "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/278838-dylan-scicluna/27-50610486/",
-    "isEvolutionPlayerItem": false
-  },
-  {
-    "eaId": 50574106,
-    "name": "Artem Dovbyk",
-    "commonName": "Artem Dovbyk",
-    "overall": 86,
-    "position": "ST",
-    "altPositions": [],
-    "pace": 87,
-    "shooting": 86,
-    "passing": 75,
-    "dribbling": 84,
-    "defending": 40,
-    "physical": 86,
-    "gkDiving": null,
-    "gkHandling": null,
-    "gkKicking": null,
-    "gkReflexes": null,
-    "gkSpeed": null,
-    "gkPositioning": null,
-    "club": "Bologna FC",
-    "league": "Serie A Enilive",
-    "nation": "Ukraine",
-    "nationCode": null,
-    "cardType": "special",
-    "promo": "Moments",
-    "promoOrder": 29950200,
-    "releaseDate": "2026-12-11T18:00:45.173Z",
-    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/player-item/27-50574106.6ad1770506aa58006b473d4b048a8c83293b5b803c095b6cf3b1f5ed1e8bedba.webp",
-    "cardBgImageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/rarities-level-0-large/90.e0b7402a727e21f341d4c826275e1ca6b5cc878bd38725b29fa8fd1993441643.png",
-    "cardFullUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=500/2027/futgg-player-item-card/27-50574106.098afe83b8b5fd278252949177f5ed63e56eff7540d082a137e6893d08f9e856.webp",
-    "skillMoves": 4,
-    "weakFoot": 4,
-    "foot": "Left",
-    "height": 189,
-    "game": "27",
-    "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/242458-artem-dovbyk/27-50574106/",
-    "isEvolutionPlayerItem": false
-  },
-  {
-    "eaId": 50552358,
-    "name": "Harry Wilson",
-    "commonName": "Harry Wilson",
-    "overall": 86,
-    "position": "RW",
-    "altPositions": [
-      "RM",
-      "CAM"
-    ],
-    "pace": 84,
-    "shooting": 88,
-    "passing": 87,
-    "dribbling": 87,
-    "defending": 50,
-    "physical": 64,
-    "gkDiving": null,
-    "gkHandling": null,
-    "gkKicking": null,
-    "gkReflexes": null,
-    "gkSpeed": null,
-    "gkPositioning": null,
-    "club": "Leeds United",
-    "league": "Premier League",
-    "nation": "Wales",
-    "nationCode": null,
-    "cardType": "special",
-    "promo": "Moments",
-    "promoOrder": 29950200,
-    "releaseDate": "2026-12-11T18:00:41.578Z",
-    "imageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/player-item/27-50552358.03bb20f4c8d1602b2b2d345c6a130e4b5acca4269a34d4a00056eecedc9e757c.webp",
-    "cardBgImageUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/rarities-level-0-large/90.e0b7402a727e21f341d4c826275e1ca6b5cc878bd38725b29fa8fd1993441643.png",
-    "cardFullUrl": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=500/2027/futgg-player-item-card/27-50552358.1598d0d3745d7fe22fa53269a91f5dc1c1b8cad67eb81085400d8bab8024a941.webp",
-    "skillMoves": 4,
-    "weakFoot": 4,
-    "foot": "Left",
-    "height": 173,
-    "game": "27",
-    "source": "futgg",
-    "sourceUrl": "https://www.fut.gg/players/220710-harry-wilson/27-50552358/",
-    "isEvolutionPlayerItem": false
+    "sourceUrl": "https://www.fut.gg/players/278838-dylan-scicluna/27-50610486/"
   }
 ]
