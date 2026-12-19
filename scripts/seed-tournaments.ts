@@ -198,8 +198,8 @@ const TOURNAMENTS: Tournament[] = [
     org: "LaLiga × EA Sports",
     description:
       "Competencia oficial entre clubes de LaLiga española, equivalente a la ePremier League inglesa. La temporada 2025-26 incluye la LaLiga FC Pro SuperCup en GAMERGY Madrid, temporada regular, LaLiga FC Pro Cup y una Final en abril. Más de €200.000 en premios.",
-    status: "upcoming",
-    statusLabel: "LaLiga FC Pro SuperCup en GAMERGY Madrid, 18-20 dic · temporada regular arranca 11-12 feb 2027",
+    status: "live",
+    statusLabel: "LaLiga FC Pro SuperCup en curso en GAMERGY Madrid (18-20 dic) · temporada regular arranca 11-12 feb 2027",
     dates: "SuperCup: 18-20 dic 2026 (GAMERGY Madrid) · Temporada regular: 11-12 feb 2027 · LaLiga FC Pro Cup: 14-15 mar 2027 · Final: 11 abr 2027",
     prizePool: "€200,000+",
     mode: "Ultimate Team 1v1 (por club)",
