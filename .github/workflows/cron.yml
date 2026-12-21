@@ -1,0 +1,42 @@
+name: Scheduled cron jobs
+
+# Replaces Vercel Cron (removed with vercel.json). Each schedule hits one
+# /api/cron endpoint with the Bearer CRON_SECRET the routes already check.
+# Times are UTC, same as the old vercel.json.
+on:
+  schedule:
+    - cron: "0 6 * * *"   # sync-fixtures
+    - cron: "0 8 * * *"   # update-matches
+    - cron: "0 12 * * *"  # refresh-videos
+    - cron: "0 15 * * *"  # match-reminders
+    - cron: "0 4 1 * *"   # cleanup-notifications (monthly)
+  workflow_dispatch:
+    inputs:
+      endpoint:
+        description: "Endpoint to call manually (e.g. sync-fixtures)"
+        required: true
+
+jobs:
+  cron:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Call cron endpoint
+        env:
+          SITE_URL: ${{ vars.SITE_URL || 'https://www.modofosa.com.ar' }}
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+        run: |
+          case "${{ github.event.schedule }}" in
+            "0 6 * * *")   endpoint="sync-fixtures" ;;
+            "0 8 * * *")  endpoint="update-matches" ;;
+            "0 12 * * *") endpoint="refresh-videos" ;;
+            "0 15 * * *") endpoint="match-reminders" ;;
+            "0 4 1 * *")  endpoint="cleanup-notifications" ;;
+            *)            endpoint="${{ github.event.inputs.endpoint }}" ;;
+          esac
+          if [ -z "$endpoint" ]; then echo "No endpoint resolved"; exit 1; fi
+          echo "Calling /api/cron/$endpoint"
+          code=$(curl -sS -o /tmp/out.json -w "%{http_code}" \
+            -H "Authorization: Bearer $CRON_SECRET" \
+            "$SITE_URL/api/cron/$endpoint")
+          echo "HTTP $code"; cat /tmp/out.json; echo
+          [ "$code" = "200" ]

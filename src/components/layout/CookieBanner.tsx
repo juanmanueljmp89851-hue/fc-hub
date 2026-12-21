@@ -74,7 +74,7 @@ export function CookieBanner() {
             <div>
               <h4 className="mb-1 font-bold text-foreground/80">Cookies de analítica</h4>
               <p>
-                Usamos Vercel Analytics para entender cómo se usa el sitio y mejorar
+                Usamos analítica anónima para entender cómo se usa el sitio y mejorar
                 la experiencia. No recopilan datos personales identificables.
               </p>
             </div>
